@@ -1,0 +1,1 @@
+# Brightlearn_Assignment_sql_Exercise_NULL_Functions
